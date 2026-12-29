@@ -1,20 +1,20 @@
 <div align="center">
 
-# Hi there, I'm jf (imhjf) 👋
+<img src="https://github.com/imhjf.png" width="96" height="96" alt="imhjf avatar" />
+
+### Hi, I'm jf (imhjf) 👋
 
 Full-stack developer tinkering with open-source tools, AI coding agents, and cross-platform apps.
 
-### 🛠 Tech Stack
+#### 🛠 Tech Stack
 
-**Frontend**
-
+**Frontend**<br/>
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Backend**
-
+**Backend**<br/>
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -22,13 +22,12 @@ Full-stack developer tinkering with open-source tools, AI coding agents, and cro
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
-**DevOps & Databases**
-
+**DevOps & Databases**<br/>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-📫 Reach me on GitHub: [@imhjf](https://github.com/imhjf)
+<sub>📫 Reach me on GitHub: <a href="https://github.com/imhjf">@imhjf</a></sub>
 
 </div>
