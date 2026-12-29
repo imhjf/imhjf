@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/imhjf.png" width="96" height="96" alt="imhjf avatar" />
+<img src="https://github.com/imhjf.png" width="64" height="64" alt="imhjf avatar" />
 
 ### Hi, I'm jf (imhjf) 👋
 
@@ -27,6 +27,12 @@ Full-stack developer tinkering with open-source tools, AI coding agents, and cro
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+
+#### 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=imhjf&show_icons=true&theme=transparent&hide_border=true" height="150" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=imhjf&layout=compact&theme=transparent&hide_border=true" height="150" alt="Top Languages" />
 
 <sub>📫 Reach me on GitHub: <a href="https://github.com/imhjf">@imhjf</a></sub>
 
