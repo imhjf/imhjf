@@ -31,8 +31,8 @@ Full-stack developer tinkering with open-source tools, AI coding agents, and cro
 
 #### 📊 GitHub Stats
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=imhjf&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="150" alt="GitHub Stats" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=imhjf&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" height="150" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imhjf&theme=github" height="165" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=imhjf&theme=github" height="165" alt="Top Languages" />
 
 <sub>📫 Reach me on GitHub: <a href="https://github.com/imhjf">@imhjf</a></sub>
 
