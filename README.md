@@ -1,6 +1,6 @@
 # Hi there, I'm jf (imhjf) 👋
 
-Tinkering with open-source tools, AI coding agents, and cross-platform apps.
+Full-stack developer tinkering with open-source tools, AI coding agents, and cross-platform apps.
 
 ### 🛠 Tech Stack
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
