@@ -1,6 +1,6 @@
 # Hi there, I'm jf (imhjf) 👋
 
-喜欢折腾开源工具、AI Coding Agent 和跨平台应用。
+Tinkering with open-source tools, AI coding agents, and cross-platform apps.
 
 ### 🛠 Tech Stack
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
